@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kwiaciarnia – kontakt</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo">
+      <img src="logoKwiaciarnia.png" alt="logo - napis kwiaciarnia" class="logo_img">
+    </a>
+    <div class="header_icons">
+      <a href="#" ><img src="kontoK.png" alt="Konto">
+      </a>
+
+      <a href="#" class="cart">
+        <img src="koszykK.png" alt="Koszyk">
+      </a>
+
+    </div>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="kontakt.html">KONTAKT</a></li>
+      <li><a href="lokale.html">NASZE LOKALE</a></li>
+      <li><a href="#">REGULAMIN</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <form class="kontakt">
+      <input type="text" id="imie" name="imie" placeholder="Imię" class="imie" required>
+      <input type="text" id="nazwisko" name="nazwisko" placeholder="Nazwisko" class="nazwisko" required>
+      <input type="email" id="email" name="email" placeholder="Adres e-mail" class="email" required>
+
+      <select id="powod" name="powod" class="powod" required>
+        <option value="" selected disabled>Powód kontaktu</option>
+        <option>Zamówienie</option>
+        <option>Reklamacja</option>
+        <option>Współpraca</option>
+        <option>Inne</option>
+      </select>
+
+      <textarea id="wiadomosc" name="wiadomosc" placeholder="Wiadomość" class="wiadomosc" required></textarea>
+
+      <div class="kont_btns">
+        <button type="submit" class="btn_formu">Wyślij</button>
+        <button type="reset" class="btn_formu">Wyczyść</button>
+      </div>
+
+    </form>
+  </main>
+
+</body>
+</html>
